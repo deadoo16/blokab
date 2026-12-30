@@ -8,6 +8,8 @@ Blokab helps you make normal maps (`_n.png`) and specular maps (`_s.png`) by han
 
 **Depth and normal map**
 - Dig, raise and smooth the surface with a brush
+- Smooth along the height, so the light follows your relief
+- Snap to whole pixels, or to 1/2, 1/3 or 1/4 of a pixel
 - Bevel edges with a slope, a rounded profile or steps, in up to 16 directions
 - Push or pull a selection right on the 3D block
 - Draw stairs and tilted bands
@@ -21,7 +23,10 @@ Blokab helps you make normal maps (`_n.png`) and specular maps (`_s.png`) by han
 **Working with packs**
 - Open a whole resource pack folder and browse its blocks in 3D
 - Edit blocks with several faces, doors, beds, block states and animated textures
-- Copy your relief to similar blocks
+- Switch between versions (colors, woods, copper stages) and states (lit, open...) while keeping your selection
+- Copy and paste maps between blocks, then move, rotate or flip the piece
+- Copy your relief to other versions of a block and to similar blocks
+- See through stained glass, ice, slime and honey in the 3D preview
 - Save straight into your pack, or export the images
 
 **And also**
