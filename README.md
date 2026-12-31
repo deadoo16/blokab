@@ -8,6 +8,9 @@ Blokab helps you make normal maps (`_n.png`) and specular maps (`_s.png`) by han
 
 **Depth and normal map**
 - Dig, raise and smooth the surface with a brush
+- Draw straight lines, one by one or linked together
+- Paint normal map colors directly: pick an angle on a color ball, or take one with the eyedropper
+- Paint angles that follow the way you move the mouse
 - Smooth along the height, so the light follows your relief
 - Snap to whole pixels, or to 1/2, 1/3 or 1/4 of a pixel
 - Bevel edges with a slope, a rounded profile or steps, in up to 16 directions
@@ -27,11 +30,15 @@ Blokab helps you make normal maps (`_n.png`) and specular maps (`_s.png`) by han
 - Copy and paste maps between blocks, then move, rotate or flip the piece
 - Copy your relief to other versions of a block and to similar blocks
 - See through stained glass, ice, slime and honey in the 3D preview
+- Change the resolution: the color texture is saved at the same size and still looks the same
 - Save straight into your pack, or export the images
 
 **And also**
-- Selection tools: rectangle, ellipse, lassos and magic wand
-- Preview with sun, torch and rain
+- Selection tools: rectangle, hollow rectangle, ellipse, lassos and magic wand
+- Symmetry: left and right, top and bottom, or both
+- Hold a button to see your block without your work
+- Save a photo (with the sky or a transparent background) or a turning video of your block
+- Preview with sun, torch and rain, and choose the ground that shiny blocks reflect
 - Textures from 8× to 512×
 - English and French
 - Hover any setting for 3 seconds to see what it does
